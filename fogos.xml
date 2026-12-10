@@ -17,11 +17,11 @@
   <project name="vendor_motorola_camera" path="vendor/motorola/camera" remote="the-heaven-star" revision="refs/heads/lineage-24.0" clone-depth="1" />
 
   <remove-project path="vendor/qcom/opensource/healthd-ext" optional="true" />
-  <project name="android_vendor_qcom_opensource_healthd-ext" path="vendor/qcom/opensource/healthd-ext" remote="the-heaven-star" revision="refs/heads/lineage-24.0-6.1" />
+  <project name="android_vendor_qcom_opensource_healthd-ext" path="vendor/qcom/opensource/healthd-ext" remote="the-heaven-star" revision="refs/heads/lineage-24.0" />
   <remove-project path="hardware/qcom-caf/bootctrl" optional="true" />
-  <project name="android_hardware_qcom_bootctrl" path="hardware/qcom-caf/bootctrl" remote="the-heaven-star" revision="refs/heads/lineage-24.0-6.1" />
+  <project name="android_hardware_qcom_bootctrl" path="hardware/qcom-caf/bootctrl" remote="the-heaven-star" revision="refs/heads/lineage-24.0" />
   <remove-project path="hardware/qcom-caf/common" optional="true" />
-  <project name="android_hardware_qcom_common" path="hardware/qcom-caf/common" remote="the-heaven-star" revision="refs/heads/lineage-24.0-6.1">
+  <project name="android_hardware_qcom_common" path="hardware/qcom-caf/common" remote="the-heaven-star" revision="refs/heads/lineage-24.0">
     <linkfile src="os_pickup_aosp.mk" dest="hardware/qcom/Android.mk" />
     <linkfile src="os_pickup_sepolicy_vndr.mk" dest="device/qcom/sepolicy_vndr/SEPolicy.mk" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/msm8953/Android.bp" />
@@ -35,26 +35,26 @@
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8650/Android.bp" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8750/Android.bp" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8850/Android.bp" />
-    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm6375-6.1/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm6375-7.3/Android.bp" />
   </project>
   <remove-project path="hardware/qcom-caf/fogos-legacy-audio" optional="true" />
-  <project name="android_hardware_qcom_audio" path="hardware/qcom-caf/fogos-legacy-audio" remote="the-heaven-star" revision="refs/heads/lineage-24.0-6.1" />
-  <remove-project path="hardware/qcom-caf/sm6375-6.1/display" optional="true" />
-  <project name="android_hardware_qcom_display" path="hardware/qcom-caf/sm6375-6.1/display" remote="the-heaven-star" revision="refs/heads/lineage-24.0-6.1" />
+  <project name="android_hardware_qcom_audio" path="hardware/qcom-caf/fogos-legacy-audio" remote="the-heaven-star" revision="refs/heads/lineage-24.0" />
+  <remove-project path="hardware/qcom-caf/sm6375-7.3/display" optional="true" />
+  <project name="android_hardware_qcom_display" path="hardware/qcom-caf/sm6375-7.3/display" remote="the-heaven-star" revision="refs/heads/lineage-24.0" />
   <remove-project path="hardware/qcom-caf/thermal" optional="true" />
-  <project name="android_hardware_qcom_thermal" path="hardware/qcom-caf/thermal" remote="the-heaven-star" revision="refs/heads/lineage-24.0-6.1" />
-  <remove-project path="hardware/qcom-caf/sm6375-6.1/audio/primary-hal" optional="true" />
-  <project name="android_hardware_qcom_audio_ar" path="hardware/qcom-caf/sm6375-6.1/audio/primary-hal" remote="the-heaven-star" revision="refs/heads/lineage-24.0-6.1" />
-  <remove-project path="hardware/qcom-caf/sm6375-6.1/audio/pal" optional="true" />
-  <project name="android_vendor_qcom_opensource_arpal_lx" path="hardware/qcom-caf/sm6375-6.1/audio/pal" remote="the-heaven-star" revision="refs/heads/lineage-24.0-6.1" />
-  <remove-project path="hardware/qcom-caf/sm6375-6.1/audio/agm" optional="true" />
-  <project name="android_vendor_qcom_opensource_agm" path="hardware/qcom-caf/sm6375-6.1/audio/agm" remote="the-heaven-star" revision="refs/heads/lineage-24.0-6.1" />
-  <remove-project path="hardware/qcom-caf/sm6375-6.1/audio/graphservices" optional="true" />
-  <project name="android_vendor_qcom_opensource_audioreach_graphservices" path="hardware/qcom-caf/sm6375-6.1/audio/graphservices" remote="the-heaven-star" revision="refs/heads/lineage-24.0-6.1" />
-  <remove-project path="hardware/qcom-caf/sm6375-6.1/data-ipa-cfg-mgr" optional="true" />
-  <project name="android_vendor_qcom_opensource_data_ipa_cfg_mgr" path="hardware/qcom-caf/sm6375-6.1/data-ipa-cfg-mgr" remote="the-heaven-star" revision="refs/heads/lineage-24.0-6.1" />
-  <remove-project path="hardware/qcom-caf/sm6375-6.1/dataipa" optional="true" />
-  <project name="android_vendor_qcom_opensource_dataipa" path="hardware/qcom-caf/sm6375-6.1/dataipa" remote="the-heaven-star" revision="refs/heads/lineage-24.0-6.1" />
+  <project name="android_hardware_qcom_thermal" path="hardware/qcom-caf/thermal" remote="the-heaven-star" revision="refs/heads/lineage-24.0" />
+  <remove-project path="hardware/qcom-caf/sm6375-7.3/audio/primary-hal" optional="true" />
+  <project name="android_hardware_qcom_audio_ar" path="hardware/qcom-caf/sm6375-7.3/audio/primary-hal" remote="the-heaven-star" revision="refs/heads/lineage-24.0" />
+  <remove-project path="hardware/qcom-caf/sm6375-7.3/audio/pal" optional="true" />
+  <project name="android_vendor_qcom_opensource_arpal_lx" path="hardware/qcom-caf/sm6375-7.3/audio/pal" remote="the-heaven-star" revision="refs/heads/lineage-24.0" />
+  <remove-project path="hardware/qcom-caf/sm6375-7.3/audio/agm" optional="true" />
+  <project name="android_vendor_qcom_opensource_agm" path="hardware/qcom-caf/sm6375-7.3/audio/agm" remote="the-heaven-star" revision="refs/heads/lineage-24.0" />
+  <remove-project path="hardware/qcom-caf/sm6375-7.3/audio/graphservices" optional="true" />
+  <project name="android_vendor_qcom_opensource_audioreach_graphservices" path="hardware/qcom-caf/sm6375-7.3/audio/graphservices" remote="the-heaven-star" revision="refs/heads/lineage-24.0" />
+  <remove-project path="hardware/qcom-caf/sm6375-7.3/data-ipa-cfg-mgr" optional="true" />
+  <project name="android_vendor_qcom_opensource_data_ipa_cfg_mgr" path="hardware/qcom-caf/sm6375-7.3/data-ipa-cfg-mgr" remote="the-heaven-star" revision="refs/heads/lineage-24.0" />
+  <remove-project path="hardware/qcom-caf/sm6375-7.3/dataipa" optional="true" />
+  <project name="android_vendor_qcom_opensource_dataipa" path="hardware/qcom-caf/sm6375-7.3/dataipa" remote="the-heaven-star" revision="refs/heads/lineage-24.0" />
   <remove-project path="hardware/motorola" optional="true" />
   <project name="android_hardware_motorola" path="hardware/motorola" remote="the-heaven-star" revision="refs/heads/lineage-24.0" />
   <remove-project path="hardware/samsung_slsi/nfc" optional="true" />
